@@ -1,0 +1,6 @@
+{
+  "name": "عيادة الدكتور محمود رياض | Dr. Mahmoud Riyadh Dental Clinic",
+  "description": "عيادة الدكتور محمود رياض لطب الأسنان في صنعاء، اليمن — رعاية متخصصة في طب الأسنان العام، الحشوات الترميمية، زراعة الأسنان، وجراحة الفم والوجه والفكين.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

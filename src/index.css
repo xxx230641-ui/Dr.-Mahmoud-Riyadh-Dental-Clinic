@@ -1,0 +1,65 @@
+@import "tailwindcss";
+
+@theme {
+  --color-sage: #89947F;
+  --color-sage-deep: #3E4937;
+  --color-sage-dark: #1F281C;
+  --color-sage-soft: #E8ECE4;
+  --color-peach: #F2D0A9;
+  --color-peach-soft: #FBF1E4;
+  --color-cream: #F8F7F2;
+  --color-sand: #EFECE3;
+}
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+    font-family: 'Tajawal', 'Cairo', sans-serif;
+    background-color: #F8F7F2;
+    color: #1F281C;
+  }
+
+  html[dir="rtl"] body {
+    font-family: 'Tajawal', 'Cairo', sans-serif;
+  }
+
+  html[dir="rtl"] h1,
+  html[dir="rtl"] h2,
+  html[dir="rtl"] h3,
+  html[dir="rtl"] .font-display {
+    font-family: 'Cairo', 'Tajawal', sans-serif;
+  }
+
+  html[dir="ltr"] body {
+    font-family: 'Plus Jakarta Sans', sans-serif;
+  }
+
+  html[dir="ltr"] h1,
+  html[dir="ltr"] h2,
+  html[dir="ltr"] h3,
+  html[dir="ltr"] .font-display {
+    font-family: 'Fraunces', Georgia, serif;
+  }
+
+  .tabular-nums {
+    font-variant-numeric: tabular-nums;
+  }
+
+  :focus-visible {
+    outline: 2px solid #3E4937;
+    outline-offset: 2px;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
+}
